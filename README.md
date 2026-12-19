@@ -1,4 +1,4 @@
-# CellDesigner Annotation Finder
+# CellDesigner Annotation Finder 
 
 Finds, checks and applies **HGNC** (gene) and **ChEBI** (chemical) codes for the species of a
 [CellDesigner](https://www.celldesigner.org) SBML model, offline, with two public databases:
