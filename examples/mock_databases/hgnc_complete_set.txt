@@ -1,0 +1,10 @@
+hgnc_id	symbol	name	locus_group	locus_type	status	location	alias_symbol	alias_name	prev_symbol	prev_name	gene_group	gene_group_id
+HGNC:1001	PRTA	protein A	protein-coding gene	gene with protein product	Approved	1p1					 	
+HGNC:1002	PRTB	protein B	protein-coding gene	gene with protein product	Approved	1p2					 	
+HGNC:1003	KIN1	kinase K	protein-coding gene	gene with protein product	Approved	2q1	KINK				Example kinases	900
+HGNC:1004	GENG	gene G1	protein-coding gene	gene with protein product	Approved	3p1						
+HGNC:1005	PRTC	protein C	protein-coding gene	gene with protein product	Approved	4p1			OLDC	old protein C		
+HGNC:1010	AMBA	ambiguous gene A	protein-coding gene	gene with protein product	Approved	5p1	AMB					
+HGNC:1011	AMBB	ambiguous gene B	protein-coding gene	gene with protein product	Approved	5p2	AMB					
+HGNC:1099	OLDX	withdrawn example	withdrawn	withdrawn	Entry Withdrawn							
+HGNC:1012	LIGL	ligand L	protein-coding gene	gene with protein product	Approved	6p1						

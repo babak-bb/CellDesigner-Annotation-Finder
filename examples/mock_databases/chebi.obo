@@ -1,0 +1,43 @@
+format-version: 1.2
+ontology: chebi
+
+[Term]
+id: CHEBI:29108
+name: calcium(2+)
+alt_id: CHEBI:22984
+synonym: "Ca(2+)" RELATED [IUPAC]
+synonym: "calcium ion" RELATED []
+property_value: chemrof:charge "2" xsd:integer
+property_value: chemrof:generalized_empirical_formula "Ca" xsd:string
+is_a: CHEBI:23000 ! cation
+
+[Term]
+id: CHEBI:16001
+name: ligandol
+synonym: "Ligand L" EXACT []
+property_value: chemrof:generalized_empirical_formula "C2H6O" xsd:string
+is_a: CHEBI:50000 ! alcohol
+
+[Term]
+id: CHEBI:16002
+name: orphan molecule
+is_a: CHEBI:50000 ! alcohol
+
+[Term]
+id: CHEBI:15422
+name: ATP
+synonym: "adenosine 5'-triphosphate" EXACT []
+is_a: CHEBI:50001 ! nucleotide
+
+[Term]
+id: CHEBI:30616
+name: sodium(1+)
+synonym: "Na+" EXACT []
+property_value: chemrof:charge "1" xsd:integer
+property_value: chemrof:generalized_empirical_formula "Na" xsd:string
+
+[Term]
+id: CHEBI:99999
+name: obsolete thing
+is_obsolete: true
+replaced_by: CHEBI:16001

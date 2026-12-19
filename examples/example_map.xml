@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" xmlns:celldesigner="http://www.sbml.org/2001/ns/celldesigner" level="2" version="4">
+<model metaid="m" id="m">
+<annotation>
+<celldesigner:extension>
+<celldesigner:modelVersion>4.0</celldesigner:modelVersion>
+<celldesigner:listOfIncludedSpecies>
+<celldesigner:species id="s20" name="Protein A"><celldesigner:annotation><celldesigner:complexSpecies>s11</celldesigner:complexSpecies><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr1</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:annotation></celldesigner:species>
+<celldesigner:species id="s21" name="Protein B"><celldesigner:annotation><celldesigner:complexSpecies>s11</celldesigner:complexSpecies><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr2</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:annotation></celldesigner:species>
+<celldesigner:species id="s22" name="Kinase K"><celldesigner:annotation><celldesigner:complexSpecies>s12</celldesigner:complexSpecies><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr3</celldesigner:proteinReference></celldesigner:speciesIdentity><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s22"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1003"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></celldesigner:annotation></celldesigner:species>
+<celldesigner:species id="s23" name="Ligand L"><celldesigner:annotation><celldesigner:complexSpecies>s12</celldesigner:complexSpecies><celldesigner:speciesIdentity><celldesigner:class>SIMPLE_MOLECULE</celldesigner:class><celldesigner:name>Ligand L</celldesigner:name></celldesigner:speciesIdentity></celldesigner:annotation></celldesigner:species>
+</celldesigner:listOfIncludedSpecies>
+<celldesigner:listOfSpeciesAliases>
+<celldesigner:speciesAlias id="sa1" species="s1"/>
+<celldesigner:speciesAlias id="sa2" species="s2"/>
+<celldesigner:speciesAlias id="sa3" species="s3"/>
+<celldesigner:speciesAlias id="sa4" species="s4"/>
+<celldesigner:speciesAlias id="sa5" species="s5"/>
+<celldesigner:speciesAlias id="sa6" species="s6"/>
+<celldesigner:speciesAlias id="sa7" species="s7"/>
+<celldesigner:speciesAlias id="sa8" species="s8"/>
+<celldesigner:speciesAlias id="sa9" species="s9"/>
+<celldesigner:speciesAlias id="sa10" species="s10"/>
+<celldesigner:speciesAlias id="sa11" species="s13"/>
+<celldesigner:speciesAlias id="sa12" species="s14"/>
+<celldesigner:speciesAlias id="sa13" species="s20" complexSpeciesAlias="csa11"/>
+<celldesigner:speciesAlias id="sa14" species="s21" complexSpeciesAlias="csa11"/>
+<celldesigner:speciesAlias id="sa15" species="s22" complexSpeciesAlias="csa12"/>
+<celldesigner:speciesAlias id="sa16" species="s23" complexSpeciesAlias="csa12"/>
+</celldesigner:listOfSpeciesAliases>
+<celldesigner:listOfComplexSpeciesAliases>
+<celldesigner:complexSpeciesAlias id="csa11" species="s11"/>
+<celldesigner:complexSpeciesAlias id="csa12" species="s12"/>
+</celldesigner:listOfComplexSpeciesAliases>
+<celldesigner:listOfProteins>
+<celldesigner:protein id="pr1" name="Protein A" type="GENERIC"/>
+<celldesigner:protein id="pr2" name="Protein B" type="GENERIC"/>
+<celldesigner:protein id="pr3" name="Kinase K" type="GENERIC"/>
+<celldesigner:protein id="pr9" name="Spare protein" type="GENERIC"/>
+</celldesigner:listOfProteins>
+<celldesigner:listOfGenes>
+<celldesigner:gene id="gn1" name="Gene G1" type="GENE"/>
+</celldesigner:listOfGenes>
+<celldesigner:listOfRNAs>
+<celldesigner:RNA id="rn1" name="Gene G1" type="RNA"/>
+</celldesigner:listOfRNAs>
+</celldesigner:extension>
+</annotation>
+<listOfCompartments>
+<compartment metaid="c1" id="c1" name="Extracellular" size="1" outside="default"/>
+<compartment metaid="c2" id="c2" name="Cytosol" size="1" outside="default"/>
+<compartment metaid="c3" id="c3" name="Nucleus" size="1" outside="default"/>
+</listOfCompartments>
+<listOfSpecies>
+<species metaid="s1" id="s1" name="Protein A" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr1</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s1"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1001"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s2" id="s2" name="Protein B" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr2</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s2"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1002"/><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1002"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s3" id="s3" name="Kinase K" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr3</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s3"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1003"/><rdf:li rdf:resource="urn:miriam:obo.chebi:CHEBI%3A15422"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s4" id="s4" name="Gene G1" compartment="c3" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>GENE</celldesigner:class><celldesigner:geneReference>gn1</celldesigner:geneReference></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s4"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1004"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s5" id="s5" name="Gene G1" compartment="c3" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>RNA</celldesigner:class><celldesigner:rnaReference>rn1</celldesigner:rnaReference></celldesigner:speciesIdentity></celldesigner:extension></annotation></species>
+<species metaid="s6" id="s6" name="Ligand L" compartment="c1" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>SIMPLE_MOLECULE</celldesigner:class><celldesigner:name>Ligand L</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s6"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:obo.chebi:CHEBI%3A16001"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s7" id="s7" name="Ca2+" compartment="c1" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>ION</celldesigner:class><celldesigner:name>Ca2+</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s7"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:obo.chebi:CHEBI%3A29108"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s8" id="s8" name="Ca++" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>ION</celldesigner:class><celldesigner:name>Ca++</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s8"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:obo.chebi:CHEBI%3A29108"/><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1099"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s9" id="s9" name="Protein A " compartment="c3" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr1</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s9"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1001"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s10" id="s10" name="Kinase  K inactive" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>PROTEIN</celldesigner:class><celldesigner:proteinReference>pr3</celldesigner:proteinReference></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s10"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1003"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s11" id="s11" name="A-B complex" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>COMPLEX</celldesigner:class><celldesigner:name>A-B complex</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s11"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1001"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s12" id="s12" name="K-L complex" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>COMPLEX</celldesigner:class><celldesigner:name>K-L complex</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#s12"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:hgnc:HGNC%3A1003"/><rdf:li rdf:resource="urn:miriam:obo.chebi:CHEBI%3A16001"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation></species>
+<species metaid="s13" id="s13" name="Orphan molecule" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>SIMPLE_MOLECULE</celldesigner:class><celldesigner:name>Orphan molecule</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension></annotation></species>
+<species metaid="s14" id="s14" name="Product degraded" compartment="c2" initialAmount="0"><annotation><celldesigner:extension><celldesigner:positionToCompartment>inside</celldesigner:positionToCompartment><celldesigner:speciesIdentity><celldesigner:class>DEGRADED</celldesigner:class><celldesigner:name>Product degraded</celldesigner:name></celldesigner:speciesIdentity></celldesigner:extension></annotation></species>
+</listOfSpecies>
+<listOfReactions>
+<reaction metaid="re1" id="re1" reversible="false">
+<notes><html xmlns="http://www.w3.org/1999/xhtml"><head><title/></head><body>+PMID:1000001
+PMID:1000002</body></html></notes>
+<annotation><celldesigner:extension><celldesigner:reactionType>TRANSCRIPTION</celldesigner:reactionType>
+</celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#re1"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:pubmed:1000001"/><rdf:li rdf:resource="urn:miriam:pubmed:1000002"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation>
+<listOfReactants><speciesReference metaid="re1_r0" species="s4"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re1_p0" species="s5"/></listOfProducts>
+</reaction>
+<reaction metaid="re2" id="re2" reversible="false">
+<annotation><celldesigner:extension><celldesigner:reactionType>TRANSLATION</celldesigner:reactionType>
+</celldesigner:extension></annotation>
+<listOfReactants><speciesReference metaid="re2_r0" species="s5"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re2_p0" species="s1"/></listOfProducts>
+</reaction>
+<reaction metaid="re3" id="re3" reversible="false">
+<notes><html xmlns="http://www.w3.org/1999/xhtml"><head><title/></head><body>PMID:1000003</body></html></notes>
+<annotation><celldesigner:extension><celldesigner:reactionType>STATE_TRANSITION</celldesigner:reactionType>
+<celldesigner:listOfModification><celldesigner:modification type="CATALYSIS" modifiers="s3"/></celldesigner:listOfModification>
+</celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#re3"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:pubmed:1000003"/><rdf:li rdf:resource="urn:miriam:pubmed:1000001"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation>
+<listOfReactants><speciesReference metaid="re3_r0" species="s1"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re3_p0" species="s2"/></listOfProducts>
+<listOfModifiers><modifierSpeciesReference metaid="re3_m0" species="s3"/></listOfModifiers>
+</reaction>
+<reaction metaid="re4" id="re4" reversible="false">
+<notes><html xmlns="http://www.w3.org/1999/xhtml"><head><title/></head><body>PMID:1000004</body></html></notes>
+<annotation><celldesigner:extension><celldesigner:reactionType>TRANSPORT</celldesigner:reactionType>
+</celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#re4"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:pubmed:1000004"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation>
+<listOfReactants><speciesReference metaid="re4_r0" species="s7"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re4_p0" species="s8"/></listOfProducts>
+</reaction>
+<reaction metaid="re5" id="re5" reversible="false">
+<annotation><celldesigner:extension><celldesigner:reactionType>HETERODIMER_ASSOCIATION</celldesigner:reactionType>
+</celldesigner:extension><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/"><rdf:Description rdf:about="#re5"><bqmodel:isDescribedBy><rdf:Bag><rdf:li rdf:resource="urn:miriam:pubmed:1000005"/></rdf:Bag></bqmodel:isDescribedBy></rdf:Description></rdf:RDF></annotation>
+<listOfReactants><speciesReference metaid="re5_r0" species="s1"/><speciesReference metaid="re5_r1" species="s2"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re5_p0" species="s11"/></listOfProducts>
+</reaction>
+<reaction metaid="re6" id="re6" reversible="false">
+<annotation><celldesigner:extension><celldesigner:reactionType>STATE_TRANSITION</celldesigner:reactionType>
+</celldesigner:extension></annotation>
+<listOfReactants><speciesReference metaid="re6_r0" species="s6"/><speciesReference metaid="re6_r1" species="s3"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re6_p0" species="s12"/></listOfProducts>
+</reaction>
+<reaction metaid="re7" id="re7" reversible="false">
+<annotation><celldesigner:extension><celldesigner:reactionType>TRANSPORT</celldesigner:reactionType>
+</celldesigner:extension></annotation>
+<listOfReactants><speciesReference metaid="re7_r0" species="s9"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re7_p0" species="s1"/></listOfProducts>
+</reaction>
+<reaction metaid="re8" id="re8" reversible="false">
+<annotation><celldesigner:extension><celldesigner:reactionType>STATE_TRANSITION</celldesigner:reactionType>
+<celldesigner:listOfModification><celldesigner:modification type="CATALYSIS" modifiers="s12"/></celldesigner:listOfModification>
+</celldesigner:extension></annotation>
+<listOfReactants><speciesReference metaid="re8_r0" species="s10"/></listOfReactants>
+<listOfProducts><speciesReference metaid="re8_p0" species="s14"/></listOfProducts>
+<listOfModifiers><modifierSpeciesReference metaid="re8_m0" species="s12"/></listOfModifiers>
+</reaction>
+</listOfReactions>
+</model>
+</sbml>
