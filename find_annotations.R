@@ -41,7 +41,9 @@ if (is.null(script_dir) || is.na(script_dir)) {
   script_dir <- if (length(fa)) dirname(sub("^--file=", "", fa[1])) else "."
 }
 lib <- file.path(script_dir, "R", "annotation_lib.R")
+if (!file.exists(lib)) lib <- file.path(script_dir, "annotation_lib.R")   # library placed beside the script
 if (!file.exists(lib)) lib <- file.path("R", "annotation_lib.R")
+if (!file.exists(lib)) stop("annotation_lib.R not found. Keep the folder R/ (with annotation_lib.R inside) next to this script, or put annotation_lib.R beside it.")
 source(lib)
 suppressPackageStartupMessages(library(openxlsx))
 
