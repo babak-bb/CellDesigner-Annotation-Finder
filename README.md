@@ -37,7 +37,7 @@ names that match nothing). ChEBI needs about 2 to 3 GB of memory while it is rea
 
 ## Self-test
 
-`Rscript tests/run_tests.R` runs the whole pipeline on a tiny fictional model and fictional
+`Rscript tests/run_tests.R` (run it from the repository folder) runs the whole pipeline on a tiny fictional model and fictional
 mock databases in `examples/`. It needs no download.
 
 ## Limits
